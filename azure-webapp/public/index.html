@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>PL2 Resultados Cloud</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <h1>PL2 Resultados Cloud</h1>
+        <p>Scala, Azure App Service y Azure Table Storage</p>
+      </div>
+      <button id="refreshButton" type="button">Actualizar</button>
+    </header>
+
+    <main>
+      <section class="toolbar" aria-label="Filtros">
+        <label>
+          Buscar
+          <input id="searchInput" type="search" placeholder="usuario, fase u opciones">
+        </label>
+        <label>
+          Fase
+          <select id="phaseSelect">
+            <option value="">Todas</option>
+          </select>
+        </label>
+        <div class="metric">
+          <span id="totalCount">0</span>
+          <small>registros</small>
+        </div>
+      </section>
+
+      <section class="tableWrap" aria-label="Tabla de resultados">
+        <table>
+          <thead>
+            <tr>
+              <th>Fecha</th>
+              <th>Usuario</th>
+              <th>Fase</th>
+              <th>Opciones</th>
+              <th>Resumen</th>
+              <th>Total</th>
+            </tr>
+          </thead>
+          <tbody id="resultsBody">
+            <tr>
+              <td colspan="6" class="empty">Cargando resultados...</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="details">
+        <h2>Resultado Seleccionado</h2>
+        <pre id="resultDetails">Selecciona una fila.</pre>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

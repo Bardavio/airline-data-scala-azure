@@ -1,0 +1,17 @@
+{
+  "name": "pl2-cloud-webapp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "API y visor web para resultados de la PL2.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@azure/data-tables": "^13.3.1",
+    "express": "^4.18.3"
+  }
+}

@@ -1,0 +1,39 @@
+# IDE configuration
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# Scala build output
+out/
+target/
+ProyectoScalaBase/out/
+ProyectoScalaBase/target/
+ProyectoScalaCloud/out/
+ProyectoScalaCloud/target/
+
+# Node.js dependencies
+node_modules/
+azure-webapp/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment and sensitive data
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+azure-webapp/.env
+
+# Large datasets (CRITICAL: 125MB CSV file must be ignored to prevent GitHub push errors)
+*.csv
+Airline_dataset.csv
+ProyectoScalaBase/Airline_dataset.csv
+ProyectoScalaCloud/Airline_dataset.csv
+
+# OS specific files
+.DS_Store
+Thumbs.db
